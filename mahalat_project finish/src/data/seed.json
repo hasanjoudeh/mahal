@@ -1,0 +1,36 @@
+{
+  "shops": [
+    {
+      "id": "shop1",
+      "name": "Boutique A",
+      "image": "assets/images/logo.png",
+      "description": "متجر ملابس"
+    },
+    {
+      "id": "shop2",
+      "name": "Style House",
+      "image": "assets/images/logo.png",
+      "description": "ملابس عصرية"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "shopId": "shop1",
+      "name": "قميص قطني",
+      "price": 29.99,
+      "image": "assets/images/logo.png",
+      "category": "shirts",
+      "description": "قميص مريح"
+    },
+    {
+      "id": "p2",
+      "shopId": "shop2",
+      "name": "فساتين سهرة",
+      "price": 79.5,
+      "image": "assets/images/logo.png",
+      "category": "dresses",
+      "description": "فستان أنيق"
+    }
+  ]
+}
